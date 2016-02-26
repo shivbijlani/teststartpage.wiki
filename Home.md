@@ -1,1 +1,1 @@
-`http://apps-dev.dev.microsoft.com`
+[mylink](http://apps-dev.dev.microsoft.com)
